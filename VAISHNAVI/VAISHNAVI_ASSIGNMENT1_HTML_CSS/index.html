@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ArcWatch — Smart Watch</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- ── NAVBAR ── -->
+  <nav id="navbar">
+    <div class="nav-logo">ARC<span>WATCH</span></div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#product">Product</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#" class="nav-cta">Order Now</a>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ── MOBILE MENU ── -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#home">Home</a>
+    <a href="#product">Product</a>
+    <a href="#features">Features</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <!-- ── HERO / PRODUCT SECTION ── -->
+  <section class="hero" id="home">
+    <div class="hero-bg-ring ring1"></div>
+    <div class="hero-bg-ring ring2"></div>
+    <div class="hero-bg-ring ring3"></div>
+
+    <div class="hero-text" id="heroText">
+      <span class="badge">✦ New Drop 2025</span>
+      <h1 class="hero-title">
+        Time,<br>Reimagined<br><span class="accent-word">Again.</span>
+      </h1>
+      <p class="hero-desc">
+        ArcWatch Series 5 — a titanium-grade smartwatch with live health tracking,
+        a 7-day battery, and a display so sharp you'll forget it's a screen.
+      </p>
+      <div class="hero-meta">
+        <div class="meta-item">
+          <strong>7 Days</strong>
+          <span>Battery Life</span>
+        </div>
+        <div class="meta-divider"></div>
+        <div class="meta-item">
+          <strong>100m</strong>
+          <span>Water Resistant</span>
+        </div>
+        <div class="meta-divider"></div>
+        <div class="meta-item">
+          <strong>47mm</strong>
+          <span>Case Size</span>
+        </div>
+      </div>
+      <div class="hero-actions">
+        <a href="#" class="btn-primary">Buy Now — ₹24,999</a>
+        <a href="#features" class="btn-ghost">Explore Features</a>
+      </div>
+    </div>
+
+    <div class="hero-visual" id="heroVisual">
+      <div class="watch-wrapper">
+        <!-- SVG Smartwatch Illustration -->
+        <svg class="watch-svg" viewBox="0 0 240 340" xmlns="http://www.w3.org/2000/svg" fill="none">
+          <!-- Strap top -->
+          <rect x="85" y="0" width="70" height="80" rx="12" fill="#1a1a2e"/>
+          <rect x="93" y="8" width="54" height="65" rx="8" fill="#111128"/>
+          <!-- strap holes top -->
+          <circle cx="120" cy="20" r="3" fill="#0a0a18"/>
+          <circle cx="120" cy="32" r="3" fill="#0a0a18"/>
+          <circle cx="120" cy="44" r="3" fill="#0a0a18"/>
+
+          <!-- Watch Body -->
+          <rect x="40" y="75" width="160" height="190" rx="36" fill="#1a1a2e"/>
+          <!-- Bezel highlight -->
+          <rect x="44" y="79" width="152" height="182" rx="33" fill="none" stroke="rgba(255,200,60,0.15)" stroke-width="1.5"/>
+
+          <!-- Screen -->
+          <rect x="54" y="89" width="132" height="162" rx="26" fill="#0d0d22"/>
+
+          <!-- Watch face content -->
+          <!-- Time display -->
+          <text x="120" y="135" text-anchor="middle" font-family="Bebas Neue, sans-serif" font-size="38" fill="#ffffff" letter-spacing="2">10:48</text>
+          <!-- Date -->
+          <text x="120" y="154" text-anchor="middle" font-family="Outfit, sans-serif" font-size="10" fill="rgba(255,255,255,0.45)" letter-spacing="1">MON, 07 APR 2025</text>
+
+          <!-- Heart rate arc -->
+          <path d="M68 178 A52 52 0 0 1 172 178" stroke="rgba(255,80,80,0.2)" stroke-width="5" stroke-linecap="round"/>
+          <path d="M68 178 A52 52 0 0 1 140 178" stroke="#ff5050" stroke-width="5" stroke-linecap="round" stroke-dasharray="72 100"/>
+          <!-- Heart icon -->
+          <text x="120" y="185" text-anchor="middle" font-size="14">❤️</text>
+          <text x="120" y="200" text-anchor="middle" font-family="Bebas Neue, sans-serif" font-size="18" fill="#ff5050" letter-spacing="1">76 BPM</text>
+
+          <!-- Step counter row -->
+          <rect x="64" y="212" width="50" height="28" rx="8" fill="rgba(255,200,60,0.08)" stroke="rgba(255,200,60,0.2)" stroke-width="1"/>
+          <text x="89" y="223" text-anchor="middle" font-family="Outfit, sans-serif" font-size="7" fill="rgba(255,255,255,0.4)">STEPS</text>
+          <text x="89" y="235" text-anchor="middle" font-family="Bebas Neue, sans-serif" font-size="13" fill="#ffc83c">8,204</text>
+
+          <rect x="126" y="212" width="50" height="28" rx="8" fill="rgba(0,210,180,0.08)" stroke="rgba(0,210,180,0.2)" stroke-width="1"/>
+          <text x="151" y="223" text-anchor="middle" font-family="Outfit, sans-serif" font-size="7" fill="rgba(255,255,255,0.4)">SLEEP</text>
+          <text x="151" y="235" text-anchor="middle" font-family="Bebas Neue, sans-serif" font-size="13" fill="#00d2b4">7.2 HRS</text>
+
+          <!-- Crown / side button -->
+          <rect x="199" y="120" width="8" height="28" rx="4" fill="#2a2a4e"/>
+          <rect x="199" y="160" width="8" height="16" rx="4" fill="#2a2a4e"/>
+
+          <!-- Strap bottom -->
+          <rect x="85" y="260" width="70" height="80" rx="12" fill="#1a1a2e"/>
+          <rect x="93" y="267" width="54" height="65" rx="8" fill="#111128"/>
+          <circle cx="120" cy="280" r="3" fill="#0a0a18"/>
+          <circle cx="120" cy="292" r="3" fill="#0a0a18"/>
+          <circle cx="120" cy="304" r="3" fill="#0a0a18"/>
+
+          <!-- Gold accent line on strap -->
+          <line x1="93" y1="82" x2="147" y2="82" stroke="rgba(255,200,60,0.3)" stroke-width="1"/>
+          <line x1="93" y1="258" x2="147" y2="258" stroke="rgba(255,200,60,0.3)" stroke-width="1"/>
+        </svg>
+
+        <!-- Glow underneath -->
+        <div class="watch-glow"></div>
+
+        <!-- Floating stat chips -->
+        <div class="chip chip-left" id="chipLeft">
+          <span class="chip-icon">🏃</span>
+          <div>
+            <strong>Active</strong>
+            <small>3 Goals Hit</small>
+          </div>
+        </div>
+        <div class="chip chip-right" id="chipRight">
+          <span class="chip-icon">🔋</span>
+          <div>
+            <strong>86%</strong>
+            <small>Battery Left</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="screens">
+  <h2 style="text-align:center;">Watch Screens</h2>
+  <div class="screen-container">
+    <div class="screen-box">⌚ Fitness</div>
+    <div class="screen-box">❤️ Health</div>
+    <div class="screen-box">📱 Notifications</div>
+  </div>
+</section>
+
+  <!-- ── FEATURES SECTION ── -->
+  <section class="features" id="features">
+    <p class="section-label">Why ArcWatch</p>
+    <h2 class="section-title">Every detail.<br>Every second.</h2>
+
+    <div class="cards-grid">
+
+      <div class="feature-card" data-delay="0">
+        <div class="card-top">
+          <div class="card-icon icon-health">💓</div>
+          <span class="card-tag">Health</span>
+        </div>
+        <h3 class="card-title">24/7 Health Monitoring</h3>
+        <p class="card-desc">
+          Continuous heart rate, SpO₂, stress score, and sleep stage tracking — powered by a medical-grade optical sensor array.
+        </p>
+        <div class="card-stat">
+          <div class="stat-bar"><div class="stat-fill" style="width:90%; background: #ff5050;"></div></div>
+          <span>Accuracy: 98.4%</span>
+        </div>
+      </div>
+
+      <div class="feature-card" data-delay="150">
+        <div class="card-top">
+          <div class="card-icon icon-battery">⚡</div>
+          <span class="card-tag">Power</span>
+        </div>
+        <h3 class="card-title">7-Day Battery</h3>
+        <p class="card-desc">
+          The most efficient smartwatch chipset we've built. Full GPS + always-on display. One charge takes you through the whole week.
+        </p>
+        <div class="card-stat">
+          <div class="stat-bar"><div class="stat-fill" style="width:70%; background: #ffc83c;"></div></div>
+          <span>86% charged right now</span>
+        </div>
+      </div>
+
+      <div class="feature-card" data-delay="300">
+        <div class="card-top">
+          <div class="card-icon icon-connect">📡</div>
+          <span class="card-tag">Connected</span>
+        </div>
+        <h3 class="card-title">Smart Notifications</h3>
+        <p class="card-desc">
+          Calls, messages, UPI alerts, maps, and app updates — all on your wrist. Reply with quick responses or your voice.
+        </p>
+        <div class="card-stat">
+          <div class="stat-bar"><div class="stat-fill" style="width:100%; background: #00d2b4;"></div></div>
+          <span>iOS & Android ready</span>
+        </div>
+      </div>
+      <div style="text-align:center; margin-top:40px;">
+  <h3>Customer Rating</h3>
+  ⭐⭐⭐⭐☆
+  <p>4.5/5 based on 2,000+ users</p>
+</div>
+
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer id="contact">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo">ARC<span>WATCH</span></div>
+        <p>Premium wearables. Built for everyday achievers.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Support</a>
+        <a href="#">Warranty</a>
+        <a href="#">Careers</a>
+      </div>
+      <p class="footer-copy">© 2025 ArcWatch Technologies</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+  <!-- ── QR CODE MODAL ── -->
+<div id="qrModal" class="qr-modal">
+  <div class="qr-content">
+    <span id="closeQR">&times;</span>
+    <h2>Scan to Pay</h2>
+    <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=demo-payment" alt="QR Code">
+    <p>This QR leads nowhere (demo only)</p>
+  </div>
+</div>
+</body>
+</html>
